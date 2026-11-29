@@ -5,6 +5,7 @@ A mobile-friendly listing workspace for SunSpa South Africa and Nicom-AI.
 ## Features
 - Create, view, edit, duplicate and delete listing records.
 - Separate SunSpa and Nicom-AI business profiles.
+- Includes a starter Nicom-AI service listing for AI-powered social media marketing, content planning, publishing support and marketing workflow automation. It is saved as a draft with no invented price; confirm scope and pricing before publishing.
 - Filter by business and status; search listing content.
 - Store listing details, prices, descriptions, internal references, image previews and Facebook listing URLs.
 - Track Draft, Ready to Publish, Published - manually confirmed, Needs Update and Archived states.
