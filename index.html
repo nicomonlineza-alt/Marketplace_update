@@ -37,7 +37,9 @@
 <script>
 const KEY='marketplace-update-listings-v1';
 const businesses={sunspa:{name:'SunSpa South Africa',area:'South Africa',site:'https://sunspasouthafrica.com'},nicom:{name:'Nicom-AI',area:'Cape Town',site:'https://nicom2.vercel.app'}};
+const starterNicomService={id:'nicom-social-ai-service',business:'nicom',status:'Draft',title:'AI-Powered Social Media Marketing for Cape Town Businesses',price:'',category:'Social Media Marketing & AI',condition:'Not applicable',location:'Cape Town, Western Cape',description:'Grow your business presence with a joined-up social media and AI service from Nicom-AI.\n\n• Social media content planning and monthly calendars.\n• Platform-ready captions, post concepts and creative direction.\n• Scheduling and publishing support for connected social accounts.\n• AI-assisted enquiry handling, lead capture and follow-up workflows.\n• Practical AI automation to reduce repetitive marketing and admin tasks.\n• Performance reviews and recommendations to improve future content.\n\nServices are scoped around your business, audience and chosen platforms. Pricing is provided after a discovery discussion. No specific reach, leads or sales results are guaranteed.',reference:'NICOM-SOCIAL-AI',facebookUrl:'',image:'',tags:'social media marketing, AI, content creation, automation, Cape Town',notes:'Starter service listing. Confirm package scope, platforms and pricing before publishing.',createdAt:Date.now(),updatedAt:Date.now()};
 let listings=load(), pendingImage='';
+if(!listings.length){listings=[starterNicomService];save();}
 const $=id=>document.getElementById(id);
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return []}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(listings));return true}catch(e){alert('Could not save. Image may be too large for browser storage. Try a smaller image or remove it.');return false}}
