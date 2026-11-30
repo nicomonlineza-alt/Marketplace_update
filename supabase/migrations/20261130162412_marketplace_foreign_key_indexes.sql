@@ -1,0 +1,9 @@
+CREATE INDEX IF NOT EXISTS idx_conversations_assigned_to ON public.conversations (assigned_to);
+CREATE INDEX IF NOT EXISTS idx_conversations_contact_id ON public.conversations (contact_id);
+CREATE INDEX IF NOT EXISTS idx_leads_organization_id ON public.leads (organization_id);
+CREATE INDEX IF NOT EXISTS idx_listing_drafts_approved_by ON public.listing_drafts (approved_by);
+CREATE INDEX IF NOT EXISTS idx_listing_drafts_product_id ON public.listing_drafts (product_id);
+CREATE INDEX IF NOT EXISTS idx_organization_members_user_id ON public.organization_members (user_id);
+CREATE INDEX IF NOT EXISTS idx_product_knowledge_product_id ON public.product_knowledge (product_id);
+CREATE INDEX IF NOT EXISTS idx_sales_activity_contact_id ON public.sales_activity (contact_id);
+CREATE INDEX IF NOT EXISTS idx_sales_activity_conversation_id ON public.sales_activity (conversation_id);
