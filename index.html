@@ -7,17 +7,107 @@
 :root{--bg:#10151b;--panel:#171f28;--panel2:#1c2732;--line:#2b3946;--text:#edf5f7;--muted:#9aabb7;--green:#39ff6b;--cyan:#00d1ff;--red:#ff657a;--shadow:8px 8px 18px #0a0e12,-6px -6px 18px #202a35}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0%,#1b2933 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1200px;margin:auto;padding:28px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--green),var(--cyan));box-shadow:0 0 25px #00d1ff35;display:grid;place-items:center;color:#071015;font-weight:900}.brand h1{font-size:20px;margin:0;letter-spacing:.3px}.brand small{color:var(--muted)}.badge{font-size:11px;color:var(--green);border:1px solid #39ff6b55;border-radius:99px;padding:5px 9px}.notice{padding:12px 15px;border:1px solid #00d1ff45;background:#00d1ff0c;border-radius:13px;color:#ccebf2;margin-bottom:20px;font-size:13px}.toolbar,.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.toolbar{justify-content:space-between;margin-bottom:20px}.filters{margin-bottom:18px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:11px;padding:10px 14px;box-shadow:var(--shadow);font-weight:650}.btn:hover{border-color:var(--cyan)}.btn.primary{background:linear-gradient(110deg,#39ff6b,#00d1ff);color:#071015;border:0}.btn.danger{color:var(--red);border-color:#ff657a55}.btn.small{padding:7px 10px;font-size:12px}.select,.search,.field input,.field textarea,.field select{background:#0e151c;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 12px;outline:none;width:100%}.search{max-width:260px}.select{width:auto;min-width:160px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}.stat,.card,.formbox{background:linear-gradient(145deg,#1a242e,#141b23);border:1px solid #ffffff0c;border-radius:16px;box-shadow:var(--shadow)}.stat{padding:15px}.stat span{display:block;color:var(--muted);font-size:12px}.stat strong{font-size:24px}.listing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:15px;display:grid;grid-template-columns:110px 1fr;gap:14px;min-width:0}.thumb{width:110px;height:110px;border-radius:12px;background:#0c1218;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;color:var(--muted);font-size:12px}.thumb img{width:100%;height:100%;object-fit:cover}.card h3{margin:0 0 4px;font-size:16px}.meta{color:var(--muted);font-size:12px}.price{color:var(--green);font-weight:800;margin:7px 0}.desc{font-size:13px;color:#c4d0d8;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}.pill{display:inline-block;border-radius:99px;padding:3px 8px;font-size:11px;background:#00d1ff17;color:#8ceaff;border:1px solid #00d1ff35}.empty{text-align:center;color:var(--muted);padding:55px 15px;border:1px dashed var(--line);border-radius:16px;grid-column:1/-1}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#05090dcc;display:grid;place-items:center;padding:16px;z-index:5;overflow:auto}.formbox{width:min(720px,100%);padding:22px;margin:auto}.formhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.formhead h2{margin:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:12px;color:var(--muted)}.field.full{grid-column:1/-1}.field textarea{min-height:95px;resize:vertical}.formfoot{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.help{font-size:11px;color:var(--muted)}.filepreview{max-width:100px;max-height:100px;border-radius:9px;object-fit:cover}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#1e3038;border:1px solid #39ff6b66;padding:10px 15px;border-radius:12px;z-index:9;box-shadow:var(--shadow)}.footer{margin-top:28px;color:var(--muted);font-size:11px;text-align:center}
 @media(max-width:760px){.shell{padding:18px 13px 40px}.top{align-items:flex-start}.stats{grid-template-columns:repeat(2,1fr)}.listing-grid{grid-template-columns:1fr}.search{max-width:none;flex:1}.card{grid-template-columns:88px 1fr}.thumb{width:88px;height:88px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.toolbar{align-items:stretch}.toolbar .btn{flex:1}}
+
+/* Marketplace AI dashboard */
+.top-actions{display:flex;align-items:center;gap:10px}.ai-launch{border-color:#39ff6b66;color:var(--green)}
+#aiDashboard{max-width:1200px;margin:0 auto;padding:26px 22px 60px}
+.ai-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.ai-title h2{margin:0;font-size:24px}.ai-title p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.ai-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px}
+.ai-side,.ai-panel{background:linear-gradient(145deg,#1a242e,#141b23);border:1px solid #ffffff12;border-radius:16px;box-shadow:var(--shadow);padding:16px;min-width:0}
+.ai-side h3,.ai-panel h3{margin:0 0 12px;font-size:15px}
+.ai-nav{display:grid;gap:8px}.ai-nav button{width:100%;text-align:left;background:#0e151c;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 12px}.ai-nav button.active{border-color:var(--green);color:var(--green);background:#39ff6b0b}
+.ai-main{display:grid;gap:14px;min-width:0}.ai-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ai-stat{padding:13px;background:#0e151c;border:1px solid var(--line);border-radius:12px}.ai-stat span{display:block;color:var(--muted);font-size:11px}.ai-stat strong{font-size:22px}
+.ai-field{display:grid;gap:5px;margin:10px 0}.ai-field label{font-size:12px;color:var(--muted)}.ai-field input,.ai-field textarea,.ai-field select{width:100%;background:#0e151c;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--text);outline:none}.ai-field textarea{min-height:92px;resize:vertical}
+.ai-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ai-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ai-product{border:1px solid var(--line);background:#0e151c;border-radius:12px;padding:12px}.ai-product strong{display:block}.ai-product small{color:var(--muted)}.ai-product .ai-price{color:var(--green);font-weight:750;margin-top:7px}
+.ai-conversations{display:grid;gap:8px;max-height:420px;overflow:auto}.ai-conversation{width:100%;text-align:left;background:#0e151c;border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--text)}.ai-conversation.selected{border-color:var(--cyan)}.ai-conversation small{display:block;color:var(--muted)}
+.ai-chat{display:grid;gap:8px;max-height:360px;overflow:auto;padding:10px;background:#0b1117;border:1px solid var(--line);border-radius:12px}.ai-bubble{max-width:90%;padding:10px 12px;border-radius:12px;font-size:13px;white-space:pre-wrap}.ai-bubble.in{background:#1c2b35;justify-self:start}.ai-bubble.out{background:#123222;border:1px solid #39ff6b44;justify-self:end}.ai-bubble small{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}
+.ai-note{font-size:12px;color:#b9dce4;background:#00d1ff0c;border:1px solid #00d1ff35;border-radius:11px;padding:11px 13px}.ai-error{color:#ff9aa8;font-size:12px}.ai-success{color:var(--green);font-size:12px}.ai-hidden{display:none!important}
+.ai-login{max-width:460px;margin:55px auto}.ai-login .ai-panel{padding:24px}
+@media(max-width:760px){#aiDashboard{padding:18px 13px 40px}.ai-layout{grid-template-columns:1fr}.ai-stats{grid-template-columns:repeat(3,1fr)}.ai-products{grid-template-columns:1fr}.ai-row{grid-template-columns:1fr}.top-actions{align-items:flex-end;flex-direction:column}.ai-launch{font-size:12px;padding:8px 10px}}
+
 </style>
 </head>
 <body>
 <div class="shell">
-<header class="top"><div class="brand"><div class="mark">M</div><div><h1>Marketplace Update</h1><small>Listing workspace · SunSpa & Nicom-AI</small></div></div><span class="badge">LOCAL WORKSPACE</span></header>
+<header class="top"><div class="brand"><div class="mark">M</div><div><h1>Marketplace Update</h1><small>Listing workspace · SunSpa & Nicom-AI</small></div></div><div class="top-actions"><button class="btn ai-launch" id="openAiDashboard" type="button">✦ Marketplace AI</button><span class="badge">LOCAL WORKSPACE</span></div></header>
 <div class="notice"><strong>Facebook workflow:</strong> This app manages your listing drafts and records. Publishing, editing or removing the live Facebook Marketplace listing must be completed manually on Facebook.</div>
 <div class="toolbar"><div class="filters"><select id="businessFilter" class="select"><option value="all">All businesses</option><option value="sunspa">SunSpa South Africa</option><option value="nicom">Nicom-AI</option></select><select id="statusFilter" class="select"><option value="all">All statuses</option><option>Draft</option><option>Ready to Publish</option><option>Published - manually confirmed</option><option>Needs Update</option><option>Archived</option></select><input id="search" class="search" placeholder="Search listings…"></div><div class="filters"><button class="btn" id="exportBtn">Export JSON</button><button class="btn" id="importBtn">Import JSON</button><input type="file" id="importFile" accept="application/json" class="hidden"><button class="btn primary" id="addBtn">＋ Add listing</button></div></div>
 <section class="stats"><div class="stat"><span>Total listings</span><strong id="total">0</strong></div><div class="stat"><span>Drafts</span><strong id="drafts">0</strong></div><div class="stat"><span>Ready to publish</span><strong id="ready">0</strong></div><div class="stat"><span>Published (confirmed)</span><strong id="published">0</strong></div></section>
 <section id="listingGrid" class="listing-grid"></section>
 <div class="footer">Marketplace Update · Changes are saved in this browser on this device. Export backups regularly.</div>
 </div>
+
+<section id="aiDashboard" class="ai-hidden">
+  <div class="ai-top">
+    <div class="ai-title"><h2>Marketplace AI Command Centre</h2><p>SunSpa South Africa · AI sales workspace</p></div>
+    <div class="filters"><button class="btn" id="backToListings">← Listings</button><button class="btn small" id="aiSignOut">Sign out</button></div>
+  </div>
+  <div id="aiLogin" class="ai-login">
+    <div class="ai-panel">
+      <h3>Administrator sign in</h3>
+      <p class="meta">Sign in with the administrator account already created for the SunSpa workspace.</p>
+      <form id="aiLoginForm">
+        <div class="ai-field"><label for="aiEmail">Email address</label><input id="aiEmail" type="email" autocomplete="username" required value="nicomonlineza@gmail.com"></div>
+        <div class="ai-field"><label for="aiPassword">Password</label><input id="aiPassword" type="password" autocomplete="current-password" required></div>
+        <button class="btn primary" type="submit">Sign in securely</button>
+        <div id="aiLoginMessage" class="ai-error" role="status"></div>
+      </form>
+    </div>
+  </div>
+  <div id="aiWorkspace" class="ai-hidden">
+    <div class="ai-note">AI replies are saved in Supabase but are <strong>not sent to customers</strong>. Messenger, Telegram, Gmail and Facebook Marketplace are not connected yet. This dashboard is currently a safe testing workspace.</div>
+    <div class="ai-layout" style="margin-top:14px">
+      <aside class="ai-side">
+        <h3>Workspace</h3>
+        <div id="aiOrgName" class="meta" style="margin-bottom:12px">Loading business…</div>
+        <nav class="ai-nav">
+          <button class="active" data-ai-tab="overview">Overview</button>
+          <button data-ai-tab="products">Product catalogue</button>
+          <button data-ai-tab="tester">Test AI assistant</button>
+          <button data-ai-tab="conversations">Conversations</button>
+        </nav>
+      </aside>
+      <main class="ai-main">
+        <section class="ai-tab" id="aiTab-overview">
+          <div class="ai-stats">
+            <div class="ai-stat"><span>Active products</span><strong id="aiProductCount">—</strong></div>
+            <div class="ai-stat"><span>Conversations</span><strong id="aiConversationCount">—</strong></div>
+            <div class="ai-stat"><span>Contacts</span><strong id="aiContactCount">—</strong></div>
+          </div>
+          <div class="ai-panel"><h3>System status</h3><div id="aiStatus" class="meta">Checking secure connection…</div></div>
+          <div class="ai-panel"><h3>Next steps</h3><p class="meta">Use the AI tester to check product knowledge and price accuracy. Once testing is successful, we can add verified FAQs and then connect the customer messaging channels.</p></div>
+        </section>
+        <section class="ai-tab ai-hidden" id="aiTab-products">
+          <div class="ai-panel"><h3>SunSpa product catalogue</h3><p class="meta">Only customer-safe catalogue fields are displayed here. Internal cost prices are never requested.</p><div id="aiProductGrid" class="ai-products">Loading products…</div></div>
+        </section>
+        <section class="ai-tab ai-hidden" id="aiTab-tester">
+          <div class="ai-panel">
+            <h3>Test the AI sales assistant</h3>
+            <p class="meta">Enter a customer-style question. The AI will use the active product catalogue and verified business knowledge.</p>
+            <form id="aiTestForm">
+              <div class="ai-row">
+                <div class="ai-field"><label for="aiContactName">Customer first name (optional)</label><input id="aiContactName" placeholder="e.g. Monica"></div>
+                <div class="ai-field"><label for="aiContactEmail">Customer email (optional)</label><input id="aiContactEmail" type="email" placeholder="name@example.com"></div>
+              </div>
+              <div class="ai-field"><label for="aiContactPhone">Customer phone (optional)</label><input id="aiContactPhone" placeholder="+27…"></div>
+              <div class="ai-field"><label for="aiTestMessage">Customer message</label><textarea id="aiTestMessage" required maxlength="6000" placeholder="e.g. What is the difference between the MSPA Nest and Vito?"></textarea></div>
+              <label class="meta" style="display:flex;gap:8px;align-items:center;margin:8px 0 14px"><input id="aiContactConsent" type="checkbox"> Customer has explicitly agreed to be contacted (leave unticked for test data).</label>
+              <button class="btn primary" id="aiSendTest" type="submit">Generate AI reply</button>
+              <div id="aiTestMessageStatus" role="status" class="meta" style="margin-top:10px"></div>
+            </form>
+            <div id="aiTestReply" class="ai-hidden" style="margin-top:14px"><h3>AI response</h3><div class="ai-chat"><div id="aiReplyBubble" class="ai-bubble out"></div></div><p id="aiDeliveryStatus" class="meta"></p></div>
+          </div>
+        </section>
+        <section class="ai-tab ai-hidden" id="aiTab-conversations">
+          <div class="ai-panel"><h3>Saved conversations</h3><p class="meta">Select a conversation to review the messages saved in Supabase.</p><div id="aiConversationList" class="ai-conversations">Loading…</div></div>
+          <div class="ai-panel"><h3 id="aiConversationTitle">Conversation history</h3><div id="aiConversationChat" class="ai-chat"><span class="meta">Select a conversation above.</span></div></div>
+        </section>
+      </main>
+    </div>
+  </div>
+</section>
+
 <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="formTitle"><form id="listingForm" class="formbox"><div class="formhead"><h2 id="formTitle">Add listing</h2><button type="button" class="btn small" id="closeModal">✕ Close</button></div><input type="hidden" id="listingId"><div class="formgrid">
 <div class="field"><label for="business">Business *</label><select id="business" required><option value="sunspa">SunSpa South Africa</option><option value="nicom">Nicom-AI</option></select></div>
 <div class="field"><label for="status">Status</label><select id="status"><option>Draft</option><option>Ready to Publish</option><option>Published - manually confirmed</option><option>Needs Update</option><option>Archived</option></select></div>
@@ -61,4 +151,131 @@ $('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify({exportedAt:new 
 $('importBtn').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());const incoming=Array.isArray(data)?data:data.listings;if(!Array.isArray(incoming))throw Error('No listings array found');if(!confirm('Import '+incoming.length+' records? Existing records with matching IDs will be replaced.'))return;const map=new Map(listings.map(x=>[x.id,x]));incoming.forEach(x=>{if(x.id&&x.title&&businesses[x.business])map.set(x.id,x)});listings=[...map.values()];if(save()){render();toast('Import complete')}}catch(err){alert('Import failed: '+err.message)}e.target.value=''};
 render();
 </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+  const SUPABASE_URL = "https://zdjyumuozxpjglsvvzjm.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_urfYDSk1-aiEHsHPrvnDOw__zd8tNdr";
+  const ORG_ID = "93182959-ddce-41ac-826f-ffe6dd343e01";
+  const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  const byId = id => document.getElementById(id);
+  let currentUser = null, products = [], conversations = [], activeConversation = null;
+
+  function showDashboard() {
+    document.querySelector('.shell').classList.add('ai-hidden');
+    byId('aiDashboard').classList.remove('ai-hidden');
+  }
+  function showListings() {
+    byId('aiDashboard').classList.add('ai-hidden');
+    document.querySelector('.shell').classList.remove('ai-hidden');
+  }
+  function setTab(name) {
+    document.querySelectorAll('.ai-tab').forEach(el => el.classList.add('ai-hidden'));
+    byId('aiTab-' + name).classList.remove('ai-hidden');
+    document.querySelectorAll('.ai-nav button').forEach(el => el.classList.toggle('active', el.dataset.aiTab === name));
+    if (name === 'conversations') loadConversations();
+  }
+  function safeText(value) {
+    return String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function price(value, currency='ZAR') {
+    if (value === null || value === undefined || value === '') return 'Price to be confirmed';
+    return new Intl.NumberFormat('en-ZA',{style:'currency',currency}).format(Number(value));
+  }
+  async function loadWorkspace() {
+    const {data: membership, error: memberError} = await client.from('organization_members')
+      .select('organization_id, role').eq('organization_id', ORG_ID).eq('user_id', currentUser.id).maybeSingle();
+    if (memberError || !membership) throw new Error('This account does not have access to the SunSpa workspace.');
+    const {data: org, error: orgError} = await client.from('organizations').select('id,name')
+      .eq('id', ORG_ID).eq('is_active', true).single();
+    if (orgError || !org) throw new Error('The SunSpa workspace could not be loaded.');
+    byId('aiOrgName').textContent = org.name + ' · ' + membership.role;
+    const {data: productRows, error: productError} = await client.from('products')
+      .select('id,sku,name,category,description,specifications,selling_price,currency,selling_price_vat_inclusive,stock_status')
+      .eq('organization_id', ORG_ID).eq('is_active', true).order('name');
+    if (productError) throw new Error('Product catalogue: ' + productError.message);
+    products = productRows || [];
+    byId('aiProductCount').textContent = products.length;
+    byId('aiProductGrid').innerHTML = products.length ? products.map(p =>
+      '<article class="ai-product"><strong>'+safeText(p.name)+'</strong><small>'+safeText(p.sku||'')+' · '+safeText(p.category||'')+'</small><div class="ai-price">'+price(p.selling_price,p.currency||'ZAR')+(p.selling_price_vat_inclusive===true?' · VAT incl.':p.selling_price_vat_inclusive===false?' · VAT excl.':'')+'</div><small>Stock: '+safeText(p.stock_status||'To be confirmed')+'</small><p class="meta">'+safeText(p.description||'')+'</p></article>'
+    ).join('') : '<p class="meta">No active products found.</p>';
+    const [convCount, contactCount] = await Promise.all([
+      client.from('conversations').select('id',{count:'exact',head:true}).eq('organization_id',ORG_ID),
+      client.from('sales_contacts').select('id',{count:'exact',head:true}).eq('organization_id',ORG_ID)
+    ]);
+    byId('aiConversationCount').textContent = convCount.count ?? '—';
+    byId('aiContactCount').textContent = contactCount.count ?? '—';
+    byId('aiStatus').innerHTML = '<span class="ai-success">● Signed in · Database access verified · '+products.length+' active products loaded</span><br><span class="meta">AI replies are saved as queued and are not delivered to external channels.</span>';
+  }
+  async function loadConversations() {
+    const {data, error} = await client.from('conversations')
+      .select('id,channel,status,ai_enabled,last_message_at,subject,contact_id')
+      .eq('organization_id', ORG_ID).order('last_message_at',{ascending:false}).limit(50);
+    if (error) { byId('aiConversationList').textContent='Could not load conversations: '+error.message; return; }
+    conversations = data || [];
+    byId('aiConversationCount').textContent = conversations.length;
+    byId('aiConversationList').innerHTML = conversations.length ? conversations.map(c =>
+      '<button class="ai-conversation '+(activeConversation===c.id?'selected':'')+'" data-conversation="'+c.id+'"><strong>'+safeText(c.subject||'Sales enquiry')+'</strong><small>'+safeText(c.channel)+' · '+safeText(c.status)+' · '+(c.ai_enabled?'AI enabled':'AI paused')+'</small><small>'+safeText(c.last_message_at||'No activity yet')+'</small></button>'
+    ).join('') : '<p class="meta">No conversations yet. Run an AI test to create the first one.</p>';
+    byId('aiConversationList').querySelectorAll('[data-conversation]').forEach(btn => btn.addEventListener('click',()=>loadConversation(btn.dataset.conversation)));
+  }
+  async function loadConversation(id) {
+    activeConversation = id;
+    const conv = conversations.find(c=>c.id===id);
+    byId('aiConversationTitle').textContent = conv?.subject || 'Conversation history';
+    byId('aiConversationChat').innerHTML = '<span class="meta">Loading messages…</span>';
+    const {data,error} = await client.from('conversation_messages')
+      .select('id,direction,sender_type,body,created_at,delivery_status')
+      .eq('organization_id',ORG_ID).eq('conversation_id',id).order('created_at',{ascending:true}).limit(100);
+    if(error){byId('aiConversationChat').textContent='Could not load messages: '+error.message;return;}
+    byId('aiConversationChat').innerHTML = (data||[]).map(m =>
+      '<div class="ai-bubble '+(m.direction==='inbound'?'in':'out')+'"><small>'+safeText(m.sender_type)+' · '+safeText(m.delivery_status||'')+'</small>'+safeText(m.body)+'</div>'
+    ).join('') || '<span class="meta">No messages in this conversation.</span>';
+    byId('aiConversationList').querySelectorAll('[data-conversation]').forEach(btn=>btn.classList.toggle('selected',btn.dataset.conversation===id));
+  }
+  async function restoreSession() {
+    const {data:{session}} = await client.auth.getSession();
+    if (!session) return;
+    currentUser = session.user;
+    byId('aiLogin').classList.add('ai-hidden');
+    byId('aiWorkspace').classList.remove('ai-hidden');
+    try { await loadWorkspace(); } catch(e) { byId('aiStatus').innerHTML='<span class="ai-error">'+safeText(e.message)+'</span>'; }
+  }
+  byId('openAiDashboard').addEventListener('click',()=>{showDashboard();restoreSession()});
+  byId('backToListings').addEventListener('click',showListings);
+  document.querySelectorAll('.ai-nav button').forEach(btn=>btn.addEventListener('click',()=>setTab(btn.dataset.aiTab)));
+  byId('aiLoginForm').addEventListener('submit',async e=>{
+    e.preventDefault();byId('aiLoginMessage').textContent='Signing in…';
+    const {data,error}=await client.auth.signInWithPassword({email:byId('aiEmail').value.trim(),password:byId('aiPassword').value});
+    if(error){byId('aiLoginMessage').textContent=error.message;return;}
+    currentUser=data.user;byId('aiLogin').classList.add('ai-hidden');byId('aiWorkspace').classList.remove('ai-hidden');
+    try{await loadWorkspace();byId('aiLoginMessage').textContent='';}catch(err){byId('aiStatus').innerHTML='<span class="ai-error">'+safeText(err.message)+'</span>';}
+  });
+  byId('aiSignOut').addEventListener('click',async()=>{await client.auth.signOut();currentUser=null;activeConversation=null;byId('aiWorkspace').classList.add('ai-hidden');byId('aiLogin').classList.remove('ai-hidden');byId('aiPassword').value='';byId('aiLoginMessage').textContent='You have signed out.';});
+  byId('aiTestForm').addEventListener('submit',async e=>{
+    e.preventDefault();
+    const message=byId('aiTestMessage').value.trim();if(!message)return;
+    const button=byId('aiSendTest');button.disabled=true;button.textContent='Generating…';byId('aiTestMessageStatus').textContent='Sending securely to the AI sales function…';byId('aiTestReply').classList.add('ai-hidden');
+    const firstName=byId('aiContactName').value.trim(),email=byId('aiContactEmail').value.trim(),phone=byId('aiContactPhone').value.trim();
+    const body={organization_id:ORG_ID,message,channel:'website',contact_consent:byId('aiContactConsent').checked};
+    if(firstName||email||phone)body.contact={first_name:firstName,email,phone};
+    if(activeConversation)body.conversation_id=activeConversation;
+    const {data,error}=await client.functions.invoke('marketplace-sales',{body});
+    button.disabled=false;button.textContent='Generate AI reply';
+    if(error){byId('aiTestMessageStatus').innerHTML='<span class="ai-error">Request failed: '+safeText(error.message)+'</span>';return;}
+    if(data?.error){byId('aiTestMessageStatus').innerHTML='<span class="ai-error">'+safeText(data.error)+'</span>';return;}
+    byId('aiReplyBubble').textContent=data.reply||'No reply returned.';
+    byId('aiDeliveryStatus').textContent='Saved to Supabase · Delivery: '+(data.delivery||'not sent')+' · Conversation: '+data.conversation_id;
+    byId('aiTestReply').classList.remove('ai-hidden');
+    byId('aiTestMessageStatus').innerHTML='<span class="ai-success">AI response generated successfully. It has not been sent to a customer.</span>';
+    activeConversation=data.conversation_id;
+    await loadWorkspace();
+    if(document.getElementById('aiTab-conversations')&&!document.getElementById('aiTab-conversations').classList.contains('ai-hidden'))await loadConversations();
+  });
+  client.auth.onAuthStateChange((_event,session)=>{if(!session){currentUser=null;}});
+  restoreSession();
+})();
+</script>
+
 </body></html>
