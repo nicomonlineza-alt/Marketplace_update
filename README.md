@@ -32,3 +32,16 @@ No Facebook passwords, session cookies, private APIs, scraping or UI automation 
 - Nicom-AI: Cape Town only; https://nicom2.vercel.app
 
 Use verified product/service information only. Do not invent stock availability, specifications, warranty terms or delivery promises.
+
+## Marketplace AI dashboard
+The app now includes a secure **Marketplace AI** dashboard alongside the existing listing workspace.
+
+- Sign in with the Supabase Auth administrator account.
+- The dashboard checks membership in the SunSpa organisation before loading business data.
+- Reads active catalogue details through Supabase Row Level Security and does not request internal product cost prices.
+- Calls the authenticated `marketplace-sales` Edge Function to generate AI replies.
+- Stores customer messages, AI replies, conversations and optional contact details in Supabase.
+- The OpenAI API key remains server-side in Supabase Edge Function secrets; it is not embedded in this website.
+- AI replies are currently stored as queued and are **not sent** to Facebook, Messenger, Telegram, Gmail or customers. External channel integrations are not yet active.
+
+The existing listing manager still stores listing drafts in browser localStorage. The AI dashboard uses the shared Supabase database.
